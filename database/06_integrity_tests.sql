@@ -59,4 +59,4 @@ SELECT
  (SELECT COUNT(*) FROM pengguna
  WHERE email IN ('uji.peran@example.test')) AS residu_pengguna,
  (SELECT COUNT(*) FROM penawaran
- WHERE nama = 'Uji Harga') AS residu_penawaran
+ WHERE nama = 'Uji Harga') AS residu_penawaran;

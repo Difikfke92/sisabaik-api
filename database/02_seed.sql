@@ -2,8 +2,8 @@ BEGIN;
 INSERT INTO pengguna (nama_lengkap, email, peran) VALUES
  ('Rina Putri', 'rina.penyedia@example.test', 'penyedia'),
  ('Budi Santoso', 'budi.penyedia@example.test', 'penyedia'),
- ('Siti Rahma', 'siti.pembeli@example.test', 'pembeli'),
- ('Andi Saputra', 'andi.pembeli@example.test', 'pembeli');
+ ('Siti Rahma', 'siti.pelanggan@example.test', 'pembeli'),
+ ('Andi Saputra', 'andi.pelanggan@example.test', 'pembeli');
 INSERT INTO penyedia (
  pengguna_id, nama_usaha, alamat, nomor_telepon, status_verifikasi
 ) VALUES
